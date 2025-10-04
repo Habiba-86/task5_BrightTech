@@ -1,0 +1,153 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto',sans-serif;
+}
+:root{
+    --color:white;
+    --margin:20px;
+}
+#logo{
+    margin: 10px 0 20px 10px;
+}
+header{
+    background-color: rgba(9, 138, 236, 0.865);
+    color: var(--color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 20px;
+}
+h1,p{
+    margin-bottom: 20px;
+}
+nav ul{
+    list-style-type: none;
+    display: flex;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--color);
+    padding: 10px 10px;
+    font-size: 22px;
+}
+nav ul li a:hover{
+    color:  rgb(255, 213, 2);
+}
+#home{
+    color: var(--color);
+    background:linear-gradient(to right, rgba(9, 138, 236, 0.865),rgba(5, 176, 249, 0.441));
+    height: 350px;
+    text-align: center;
+    padding: 90px 0px;
+}
+
+.stylebutton{
+    border-radius: 4px;
+    background-color:  rgb(255, 236, 140);
+    color: rgb(19, 55, 133);
+    width: 20%;
+    margin-left: auto;
+    margin-right:auto ;
+    height: 30px;
+    padding: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+}
+.stylebutton:hover{
+    background-color: rgb(255, 213, 2);
+
+}
+#Services{
+    margin-top: var(--margin);
+    padding: 30px 22px ;
+}
+h3,h2{
+    display: block;
+    text-align: center;
+    color:rgb(44, 128, 207); 
+    margin-top: var(--margin);
+}
+h3{
+    font-size: 22px;
+}
+h2{
+    margin-top: 40px;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+.card{
+    margin-top: var(--margin);
+    display: inline-block;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow:4px 4px 5px  gainsboro;
+    background-color: white;
+    height: 160px;
+    gap:60px;
+    overflow: hidden;
+    transition: transform 0.3s ease; 
+}
+.Services{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  gap: 30px;
+}
+#Services p {
+    padding: 30px 0px ;
+    text-align: center;
+    color: rgb(0, 0, 0,0.7);
+}
+.card:hover{
+    transform:  scale(1.1); 
+    box-shadow: 5px 5px rgba(147, 146, 146, 0.5);
+}
+#About{
+    background-color: rgb(211, 230, 246);
+    padding: 50px;
+    margin-top: 60px;
+}
+#aboutus{
+    color: rgb(0, 0, 0,0.5);
+    font-size: 25px;
+  width: 1000px;
+  margin-left: 180px;
+  margin-top: 30px;
+    /* text-align: center; */
+}
+#contacts{
+    display: inline-flex;
+    font-size: 38px;
+text-align: center;
+    padding: 40px;
+    margin-left: 0;
+}
+#icons{
+   margin-left: 260px;
+   color: rgb(19, 54, 86);
+   border: 3px solid white;
+   padding: 30px;
+    transition: transform 0.5s ease; 
+}
+.contact{
+  margin-top: 30px;
+  font-size: 22px;
+}
+#icons:hover{
+   box-shadow:  5px 5px 15px rgba(255, 0, 0, 0.6),   /* red shadow */
+    -5px -5px 15px rgba(0, 0, 255, 0.6);
+    border-radius: 20px;
+      transform:  scale(1.1);
+}
+footer{
+    background-color: rgba(9, 138, 236, 0.865);
+   padding: 20px;
+    font-size: 20px;
+ display: flex;
+ justify-content: center;
+ color: white;
+}
